@@ -1,0 +1,6 @@
+{
+  "name": "Smart Hostel Management System with AI Assistant",
+  "description": "A comprehensive full-stack hostel management platform featuring dynamic QR attendance, room allocation, leave workflow, automated utility & visitor passes, dashboard analytics, and a server-side Gemini AI assistant.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
